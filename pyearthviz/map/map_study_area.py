@@ -481,7 +481,9 @@ def map_study_area(
 
     # Polygons
     sEdgecolor_poly = kwargs.get("sEdgecolor_polygon_in", "blue")
-    dLinewidth_poly = kwargs.get("dLinewidth_polygon_in", 0.8)
+    sFacecolor_poly = kwargs.get("sFacecolor_polygon_in", "none")
+    dLinewidth_poly = kwargs.get("dLinewidth_polygon_in", 0.5)
+    dAlpha_poly = kwargs.get("dAlpha_polygon_in", 0.9)
     for sPolyFile in aPolygon_files:
         if not os.path.exists(sPolyFile):
             continue
@@ -512,8 +514,8 @@ def map_study_area(
                         closed=True,
                         linewidth=dLinewidth_poly,
                         edgecolor=sEdgecolor_poly,
-                        facecolor="none",
-                        alpha=0.9,
+                        facecolor=sFacecolor_poly,
+                        alpha=dAlpha_poly,
                         transform=cpl.crs.PlateCarree(),
                         zorder=10,
                     )

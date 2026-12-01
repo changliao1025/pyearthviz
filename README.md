@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/source/_static/logo.png" alt="PyEarthViz Logo" width="400">
+</p>
+
 ### PyEarthViz
 
 [![DOI](https://zenodo.org/badge/1137223209.svg)](https://doi.org/10.5281/zenodo.18797442)
